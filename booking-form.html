@@ -1,0 +1,30 @@
+<h2>Book Event</h2>
+
+<form (ngSubmit)="submitBooking()">
+
+  <mat-form-field appearance="outline">
+    <mat-label>Name</mat-label>
+    <input matInput [(ngModel)]="name" name="name" required>
+  </mat-form-field>
+
+  <br><br>
+
+  <mat-form-field appearance="outline">
+    <mat-label>Email</mat-label>
+    <input matInput [(ngModel)]="email" name="email" required>
+  </mat-form-field>
+
+  <br><br>
+
+  <mat-form-field appearance="outline">
+    <mat-label>Tickets</mat-label>
+    <input matInput [(ngModel)]="tickets" name="tickets" required>
+  </mat-form-field>
+
+  <br><br>
+
+  <button mat-raised-button color="primary">
+    Confirm Booking
+  </button>
+
+</form>

@@ -1,0 +1,31 @@
+<h2>Event Details</h2>
+
+<mat-card style="margin:20px">
+
+  <mat-card-title>Event ID: {{event.id}}</mat-card-title>
+
+  <mat-card-content>
+
+    <p><b>Name:</b> {{event.name}}</p>
+    <p><b>Category:</b> {{event.category}}</p>
+    <p><b>Date:</b> {{event.date}}</p>
+    <p><b>Location:</b> {{event.location}}</p>
+    <p><b>Price:</b> {{event.price}}</p>
+
+    <h3>Description</h3>
+    <p>{{event.description}}</p>
+
+    <h3>Special Guests</h3>
+    <p>{{event.guests}}</p>
+
+    <h3>Schedule</h3>
+    <p>{{event.schedule}}</p>
+
+  </mat-card-content>
+
+  <button mat-raised-button color="primary"
+  [routerLink]="['/book', event.id]">
+  Book Ticket
+  </button>
+
+</mat-card>

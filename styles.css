@@ -1,0 +1,13 @@
+/* You can add global styles to this file, and also import other style files */
+
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
+body {
+    background-color: hsl(342, 88%, 60%);
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+body{
+    background: linear-gradient(to right,#e45490,#bf26d7);
+    margin:0;
+}

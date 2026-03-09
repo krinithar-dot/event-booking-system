@@ -1,0 +1,18 @@
+<h2>My Bookings</h2>
+
+<div *ngFor="let booking of bookings">
+
+  <mat-card style="margin:15px">
+
+    <mat-card-title>{{booking.name}}</mat-card-title>
+
+    <mat-card-content>
+
+      Email: {{booking.email}} <br>
+      Tickets: {{booking.tickets}}
+
+    </mat-card-content>
+
+  </mat-card>
+
+</div>
